@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1091344534638",
+    "project_id": "abhidemoapplication-253f16a5",
+    "storage_bucket": "abhidemoapplication-253f16a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091344534638:android:b762801055da2c85c46a7f",
+        "android_client_info": {
+          "package_name": "com.example.spotify_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1091344534638-vji5tctrpa90fa2ribpl7i7qfej0e9fv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.spotify_app",
+            "certificate_hash": "c50f76862277ccb40c92d03a09db3baa4bd31fae"
+          }
+        },
+        {
+          "client_id": "1091344534638-ib1j9isd99mleen29ckfmqk3fo403e30.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-NkDKwjQE-uEZ-amSN7muneMp54qlorM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1091344534638-ib1j9isd99mleen29ckfmqk3fo403e30.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
